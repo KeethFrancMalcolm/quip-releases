@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-28T07:14:33.650Z",
+  "stable": {
+    "versionName": "0.9.1",
+    "versionCode": 6,
+    "channel": "stable",
+    "publishedAt": "2026-12-28T07:14:33.585Z",
+    "apkUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.1/quip-companion-v0.9.1-signed.apk",
+    "apkSha256": "562dc705b8ebc1a7b9777fd80dd168d5a8ae64da0686138f86072d42018afa28",
+    "apkSizeBytes": 35880166,
+    "watchVersion": "0.5.0",
+    "watchUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.1/quip-cmf-watch-3-pro.wp2app",
+    "watchSha256": "789bf7af3d3ff78ca241d6bd195555eafae98bc1c81a2ca0fbc18c56ce5d5713",
+    "releaseNotes": [
+      "Revamped watch app haptics (v0.5.0) with strict timing safeguards and crisp per-action feedback",
+      "Added 1-tap .quipbackup settings export/import (excluding API keys)",
+      "Added 1-tap redacted Debug Log export in Settings",
+      "Fixed Welcome & What's New navigation, Light Mode status bar contrast, and card ripple clipping",
+      "Improved BLE stability, in-place watch slot updates, and background memory cleanup"
+    ],
+    "highlights": [
+      {
+        "tag": "WATCH HAPTICS",
+        "title": "Revamped Watch Vibrations",
+        "subtitle": "Crisp, tailored feedback across every screen in Watch v0.5.0",
+        "details": "Centralized haptic profiles with duration clamping, cooldown protection, and clean cancellation on mode switches eliminate runaway vibrations."
+      },
+      {
+        "tag": "BACKUP & LOGS",
+        "title": ".quipbackup & Redacted Logs",
+        "subtitle": "Export preferences or troubleshoot safely in 1 tap",
+        "details": "Back up your Quick Replies, AI preferences, and app filters locally without ever exposing API keys, or export a privacy-scrubbed debug log."
+      },
+      {
+        "tag": "POLISH",
+        "title": "Navigation & BLE Reliability",
+        "subtitle": "Smoother modals, cleaner Light Mode, tighter Bluetooth engine",
+        "details": "Fixed system Back behavior across all sheets, rounded card ripples, Light Mode status bar contrast, and bounded BLE queue memory."
+      }
+    ]
+  },
+  "beta": null
+}
