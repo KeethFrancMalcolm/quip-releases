@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T07:14:33.650Z",
+  "updatedAt": "2026-12-28T08:11:10.859Z",
   "stable": {
-    "versionName": "0.9.1",
-    "versionCode": 6,
+    "versionName": "0.9.2",
+    "versionCode": 7,
     "channel": "stable",
-    "publishedAt": "2026-12-28T07:14:33.585Z",
-    "apkUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.1/quip-companion-v0.9.1-signed.apk",
-    "apkSha256": "562dc705b8ebc1a7b9777fd80dd168d5a8ae64da0686138f86072d42018afa28",
-    "apkSizeBytes": 35880166,
+    "publishedAt": "2026-12-28T08:11:10.560Z",
+    "apkUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.2/quip-companion-v0.9.2-signed.apk",
+    "apkSha256": "096a11e86f499392916a52699998cff734ee75ff14ef4bbfb6ee710c60bc65e5",
+    "apkSizeBytes": 35897002,
     "watchVersion": "0.5.0",
-    "watchUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.1/quip-cmf-watch-3-pro.wp2app",
+    "watchUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.2/quip-cmf-watch-3-pro.wp2app",
     "watchSha256": "789bf7af3d3ff78ca241d6bd195555eafae98bc1c81a2ca0fbc18c56ce5d5713",
     "releaseNotes": [
-      "Revamped watch app haptics (v0.5.0) with strict timing safeguards and crisp per-action feedback",
-      "Added 1-tap .quipbackup settings export/import (excluding API keys)",
-      "Added 1-tap redacted Debug Log export in Settings",
-      "Fixed Welcome & What's New navigation, Light Mode status bar contrast, and card ripple clipping",
-      "Improved BLE stability, in-place watch slot updates, and background memory cleanup"
+      "Added secure in-app OTA updater with live download progress and 1-tap installation",
+      "Added automatic SHA-256 integrity verification and downgrade protection on every update",
+      "Added Essentials-style Update Available sheet with release notes and pre-release warnings",
+      "Added Beta Updates toggle and manual Check for Updates in Settings",
+      "Wired What's New highlight cards to load dynamically from each release"
     ],
     "highlights": [
       {
-        "tag": "WATCH HAPTICS",
-        "title": "Revamped Watch Vibrations",
-        "subtitle": "Crisp, tailored feedback across every screen in Watch v0.5.0",
-        "details": "Centralized haptic profiles with duration clamping, cooldown protection, and clean cancellation on mode switches eliminate runaway vibrations."
+        "tag": "UPDATES",
+        "title": "1-Tap In-App Updates",
+        "subtitle": "Download and install new Quip builds without leaving the app",
+        "details": "Quip now checks for new releases quietly in the background, shows a clean Update Available sheet, and hands off straight to Android's installer."
       },
       {
-        "tag": "BACKUP & LOGS",
-        "title": ".quipbackup & Redacted Logs",
-        "subtitle": "Export preferences or troubleshoot safely in 1 tap",
-        "details": "Back up your Quick Replies, AI preferences, and app filters locally without ever exposing API keys, or export a privacy-scrubbed debug log."
+        "tag": "SECURITY",
+        "title": "SHA-256 Verified Downloads",
+        "subtitle": "Every update is checked before installation begins",
+        "details": "Each APK is verified against its published SHA-256 checksum over HTTPS, protected against downgrades, and cleaned from cache automatically after install."
       },
       {
-        "tag": "POLISH",
-        "title": "Navigation & BLE Reliability",
-        "subtitle": "Smoother modals, cleaner Light Mode, tighter Bluetooth engine",
-        "details": "Fixed system Back behavior across all sheets, rounded card ripples, Light Mode status bar contrast, and bounded BLE queue memory."
+        "tag": "CHANNELS",
+        "title": "Stable & Beta Channels",
+        "subtitle": "Opt into early pre-release builds anytime from Settings",
+        "details": "Stay on Stable for polished releases or switch on Beta Updates in Settings to test new features early with clear pre-release badges."
       }
     ]
   },
