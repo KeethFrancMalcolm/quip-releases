@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T08:11:10.859Z",
+  "updatedAt": "2026-12-28T09:27:08.443Z",
   "stable": {
-    "versionName": "0.9.2",
-    "versionCode": 7,
+    "versionName": "0.9.3",
+    "versionCode": 8,
     "channel": "stable",
-    "publishedAt": "2026-12-28T08:11:10.560Z",
-    "apkUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.2/quip-companion-v0.9.2-signed.apk",
-    "apkSha256": "096a11e86f499392916a52699998cff734ee75ff14ef4bbfb6ee710c60bc65e5",
-    "apkSizeBytes": 35897002,
+    "publishedAt": "2026-12-28T09:27:08.075Z",
+    "apkUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.3/quip-companion-v0.9.3-signed.apk",
+    "apkSha256": "e4cb8ad6f8541dfd35885897b194aff6d4dafae90c4f493c0654fd6524949ccf",
+    "apkSizeBytes": 35933150,
     "watchVersion": "0.5.0",
-    "watchUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.2/quip-cmf-watch-3-pro.wp2app",
+    "watchUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.3/quip-cmf-watch-3-pro.wp2app",
     "watchSha256": "789bf7af3d3ff78ca241d6bd195555eafae98bc1c81a2ca0fbc18c56ce5d5713",
     "releaseNotes": [
-      "Added secure in-app OTA updater with live download progress and 1-tap installation",
-      "Added automatic SHA-256 integrity verification and downgrade protection on every update",
-      "Added Essentials-style Update Available sheet with release notes and pre-release warnings",
-      "Added Beta Updates toggle and manual Check for Updates in Settings",
-      "Wired What's New highlight cards to load dynamically from each release"
+      "Added OEM Battery Keep-Alive Guide with brand-specific steps and 1-tap Battery Settings shortcut",
+      "Added Thanks & Credits page honoring fmc.tools, LVGL, ML Kit, Gemini, Compose, and Supporters",
+      "Added in-app Privacy Policy, Terms of Service, Refund & Support Policy, and direct codeflows contact",
+      "Added 1-tap Delete All Local Data reset with confirmation dialog",
+      "Improved accessibility with semantic content descriptions across interactive controls"
     ],
     "highlights": [
       {
-        "tag": "UPDATES",
-        "title": "1-Tap In-App Updates",
-        "subtitle": "Download and install new Quip builds without leaving the app",
-        "details": "Quip now checks for new releases quietly in the background, shows a clean Update Available sheet, and hands off straight to Android's installer."
+        "tag": "RELIABILITY",
+        "title": "OEM Battery Keep-Alive Guide",
+        "subtitle": "Keep Quip connected in the background on any phone brand",
+        "details": "Automatically detects Nothing, Samsung, Xiaomi, OnePlus, or Pixel devices with tailored steps, live Unrestricted status, and a 1-tap Battery Settings shortcut."
       },
       {
-        "tag": "SECURITY",
-        "title": "SHA-256 Verified Downloads",
-        "subtitle": "Every update is checked before installation begins",
-        "details": "Each APK is verified against its published SHA-256 checksum over HTTPS, protected against downgrades, and cleaned from cache automatically after install."
+        "tag": "PRIVACY & TRUST",
+        "title": "Legal Docs & 1-Tap Local Reset",
+        "subtitle": "Transparent policies and instant full data wipe",
+        "details": "Read Quip's zero-ads Privacy Policy, Terms, and Support details right in Settings, or wipe all local preferences, encrypted keys, and cached updates in one tap."
       },
       {
-        "tag": "CHANNELS",
-        "title": "Stable & Beta Channels",
-        "subtitle": "Opt into early pre-release builds anytime from Settings",
-        "details": "Stay on Stable for polished releases or switch on Beta Updates in Settings to test new features early with clear pre-release badges."
+        "tag": "COMMUNITY",
+        "title": "Thanks & Credits",
+        "subtitle": "Built on great open tools and indie support",
+        "details": "A dedicated credits page celebrating fmc.tools, LVGL, Google ML Kit, Gemini, Jetpack Compose, and everyone supporting codeflows."
       }
     ]
   },
