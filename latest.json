@@ -1,42 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T09:27:08.443Z",
+  "updatedAt": "2026-12-30T09:29:40.776Z",
   "stable": {
-    "versionName": "0.9.3",
-    "versionCode": 8,
+    "versionName": "0.9.4",
+    "versionCode": 9,
     "channel": "stable",
-    "publishedAt": "2026-12-28T09:27:08.075Z",
-    "apkUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.3/quip-companion-v0.9.3-signed.apk",
-    "apkSha256": "e4cb8ad6f8541dfd35885897b194aff6d4dafae90c4f493c0654fd6524949ccf",
-    "apkSizeBytes": 35933150,
+    "publishedAt": "2026-12-30T09:29:40.406Z",
+    "apkUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.4/quip-companion-v0.9.4-signed.apk",
+    "apkSha256": "a6022d1aef46b50d92a46d93bdb0a2ddd8d3524cff9e88302066b89e24e0da16",
+    "apkSizeBytes": 35953154,
     "watchVersion": "0.5.0",
-    "watchUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.3/quip-cmf-watch-3-pro.wp2app",
-    "watchSha256": "789bf7af3d3ff78ca241d6bd195555eafae98bc1c81a2ca0fbc18c56ce5d5713",
     "releaseNotes": [
-      "Added OEM Battery Keep-Alive Guide with brand-specific steps and 1-tap Battery Settings shortcut",
-      "Added Thanks & Credits page honoring fmc.tools, LVGL, ML Kit, Gemini, Compose, and Supporters",
-      "Added in-app Privacy Policy, Terms of Service, Refund & Support Policy, and direct codeflows contact",
-      "Added 1-tap Delete All Local Data reset with confirmation dialog",
-      "Improved accessibility with semantic content descriptions across interactive controls"
+      "Added WatchCatalog model registry to display the matching CMF Watch render on the Watch tab",
+      "Fixed false \"Compatibility setup required\" prompts caused by temporary BLE drops, and added a Recheck Watch button",
+      "Improved watch voice capture error handling with actionable Bluetooth Calls and Phone Mic quick actions",
+      "Fixed watch battery reporting so misleading 100% fallbacks are never shown when real battery data is unavailable",
+      "Added a Coming Soon badge on the setup walkthrough video placeholder and applied caching, lazy-loading, and optimistic UI polish"
     ],
     "highlights": [
       {
+        "tag": "WATCH TAB",
+        "title": "Model-Aware Watch Visuals",
+        "subtitle": "Quip now recognizes your exact CMF Watch model",
+        "details": "The Watch tab automatically matches your connected hardware ID to show the right watch graphic and details without reloading on every screen update."
+      },
+      {
         "tag": "RELIABILITY",
-        "title": "OEM Battery Keep-Alive Guide",
-        "subtitle": "Keep Quip connected in the background on any phone brand",
-        "details": "Automatically detects Nothing, Samsung, Xiaomi, OnePlus, or Pixel devices with tailored steps, live Unrestricted status, and a 1-tap Battery Settings shortcut."
+        "title": "Smarter Loader & Battery Checks",
+        "subtitle": "No more false setup warnings or misleading 100% battery readings",
+        "details": "Temporary Bluetooth hiccups now retry cleanly with a 1-tap Recheck Watch button, and pre-flash safety checks never trust fake fallback battery numbers."
       },
       {
-        "tag": "PRIVACY & TRUST",
-        "title": "Legal Docs & 1-Tap Local Reset",
-        "subtitle": "Transparent policies and instant full data wipe",
-        "details": "Read Quip's zero-ads Privacy Policy, Terms, and Support details right in Settings, or wipe all local preferences, encrypted keys, and cached updates in one tap."
-      },
-      {
-        "tag": "COMMUNITY",
-        "title": "Thanks & Credits",
-        "subtitle": "Built on great open tools and indie support",
-        "details": "A dedicated credits page celebrating fmc.tools, LVGL, Google ML Kit, Gemini, Jetpack Compose, and everyone supporting codeflows."
+        "tag": "AUDIO & SPEED",
+        "title": "Clearer Voice Prompts & Faster UI",
+        "subtitle": "ctionable Bluetooth call recovery and snappier toggles",
+        "details": "When watch call audio is disconnected, Quip offers instant shortcuts to Bluetooth Settings or Phone Mic—alongside optimistic updates for faster controls."
       }
     ]
   },
