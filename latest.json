@@ -1,40 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T09:29:40.776Z",
+  "updatedAt": "2026-12-30T10:41:18.901Z",
   "stable": {
-    "versionName": "0.9.4",
-    "versionCode": 9,
+    "versionName": "0.9.5",
+    "versionCode": 10,
     "channel": "stable",
-    "publishedAt": "2026-12-30T09:29:40.406Z",
-    "apkUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.4/quip-companion-v0.9.4-signed.apk",
-    "apkSha256": "a6022d1aef46b50d92a46d93bdb0a2ddd8d3524cff9e88302066b89e24e0da16",
-    "apkSizeBytes": 35953154,
-    "watchVersion": "0.5.0",
+    "publishedAt": "2026-12-30T10:41:18.378Z",
+    "apkUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.5/quip-companion-v0.9.5-signed.apk",
+    "apkSha256": "360090b9b1a4959bbb6808bc0b287df066d9aa5e24f6261553cdabb8a245a610",
+    "apkSizeBytes": 35957926,
+    "watchVersion": "0.6.0",
+    "watchUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.5/quip-cmf-watch-3-pro.wp2app",
+    "watchSha256": "e1bfe5f5fb6937b4a2cbcc811f999d3de46b96eb72ed8df54ce71ce43a21aeed",
     "releaseNotes": [
-      "Added WatchCatalog model registry to display the matching CMF Watch render on the Watch tab",
-      "Fixed false \"Compatibility setup required\" prompts caused by temporary BLE drops, and added a Recheck Watch button",
-      "Improved watch voice capture error handling with actionable Bluetooth Calls and Phone Mic quick actions",
-      "Fixed watch battery reporting so misleading 100% fallbacks are never shown when real battery data is unavailable",
-      "Added a Coming Soon badge on the setup walkthrough video placeholder and applied caching, lazy-loading, and optimistic UI polish"
+      "Bundled Quip Watch App v0.6.0 (v6) with major reliability, safety, and smoothness upgrades",
+      "Eliminated launch screen jank: shows a calm Syncing state, batches initial BLE chat bursts into one smooth swap, and patches rows in place",
+      "Hardened message integrity: stable chat-ID taps, request-correlated AI replies, and transaction-matched send ACKs with honest Delivery Unknown handling",
+      "Upgraded watch transport & voice lifecycle with non-dropping command queues, finite voice deadlines, clean cancellations, and split-UTF-8 Sinhala/emoji framing protection",
+      "Added unified LVGL leak-free screen cleanup, Thread scroll preservation, hardware-checked haptic stops, and neutral \"Thinking...\" AI status"
     ],
     "highlights": [
       {
-        "tag": "WATCH TAB",
-        "title": "Model-Aware Watch Visuals",
-        "subtitle": "Quip now recognizes your exact CMF Watch model",
-        "details": "The Watch tab automatically matches your connected hardware ID to show the right watch graphic and details without reloading on every screen update."
+        "tag": "WATCH V0.6.0",
+        "title": "Smooth Launch & In-Place Sync",
+        "subtitle": "No more false empty-screen flashes or row-by-row jumping",
+        "details": "Quip on your watch now shows a calm syncing state on open, coalesces initial chat bursts into a single atomic render, and patches live updates in place."
+      },
+      {
+        "tag": "INTEGRITY",
+        "title": "Bulletproof Chat & AI Routing",
+        "subtitle": "Replies always go to the exact person you tapped",
+        "details": "Stable chat-ID bindings, request-generation AI reply matching, and correlated transaction IDs prevent wrong-chat opens, stale suggestions, and duplicate sends."
       },
       {
         "tag": "RELIABILITY",
-        "title": "Smarter Loader & Battery Checks",
-        "subtitle": "No more false setup warnings or misleading 100% battery readings",
-        "details": "Temporary Bluetooth hiccups now retry cleanly with a 1-tap Recheck Watch button, and pre-flash safety checks never trust fake fallback battery numbers."
-      },
-      {
-        "tag": "AUDIO & SPEED",
-        "title": "Clearer Voice Prompts & Faster UI",
-        "subtitle": "ctionable Bluetooth call recovery and snappier toggles",
-        "details": "When watch call audio is disconnected, Quip offers instant shortcuts to Bluetooth Settings or Phone Mic—alongside optimistic updates for faster controls."
+        "title": "Hardened BLE, Voice & LVGL Engine",
+        "subtitle": "Non-dropping queues, clean voice cancellation, zero leaks",
+        "details": "Upgraded command queuing with automatic retries, finite voice capture timeouts, split-UTF-8 protection for Sinhala/emoji, and leak-free screen transitions."
       }
     ]
   },
