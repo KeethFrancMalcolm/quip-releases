@@ -1,42 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T10:41:18.901Z",
+  "updatedAt": "2026-12-31T05:31:59.985Z",
   "stable": {
-    "versionName": "0.9.5",
-    "versionCode": 10,
+    "versionName": "0.9.6",
+    "versionCode": 11,
     "channel": "stable",
-    "publishedAt": "2026-12-30T10:41:18.378Z",
-    "apkUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.5/quip-companion-v0.9.5-signed.apk",
-    "apkSha256": "360090b9b1a4959bbb6808bc0b287df066d9aa5e24f6261553cdabb8a245a610",
-    "apkSizeBytes": 35957926,
-    "watchVersion": "0.6.0",
-    "watchUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.5/quip-cmf-watch-3-pro.wp2app",
-    "watchSha256": "e1bfe5f5fb6937b4a2cbcc811f999d3de46b96eb72ed8df54ce71ce43a21aeed",
+    "publishedAt": "2026-12-31T05:32:00.440Z",
+    "apkUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.6/quip-companion-v0.9.6-signed.apk",
+    "apkSha256": "c9bd9c18c7342e61c9ed38fd1f482af607ce7d15fa3a67f5664df00e1f075a78",
+    "apkSizeBytes": 35958034,
+    "watchVersion": "0.6.1",
+    "watchUrl": "https://github.com/KeethFrancMalcolm/quip-releases/releases/download/v0.9.6/quip-cmf-watch-3-pro.wp2app",
+    "watchSha256": "192eec6a9f50bf0286f3d895d9d364ecac1d20f4ad3020526ede8b89e00b2af6",
     "releaseNotes": [
-      "Bundled Quip Watch App v0.6.0 (v6) with major reliability, safety, and smoothness upgrades",
-      "Eliminated launch screen jank: shows a calm Syncing state, batches initial BLE chat bursts into one smooth swap, and patches rows in place",
-      "Hardened message integrity: stable chat-ID taps, request-correlated AI replies, and transaction-matched send ACKs with honest Delivery Unknown handling",
-      "Upgraded watch transport & voice lifecycle with non-dropping command queues, finite voice deadlines, clean cancellations, and split-UTF-8 Sinhala/emoji framing protection",
-      "Added unified LVGL leak-free screen cleanup, Thread scroll preservation, hardware-checked haptic stops, and neutral \"Thinking...\" AI status"
+      "Fixed Watch App launch crash on CMF Watch 3 Pro (v0.6.1 / v7) by slashing ARM Cortex-M4 peak stack usage from 9.1 KB to 2.7 KB",
+      "Fixed in-app OTA updater getting stuck on \"Verifying SHA-256...\" after download",
+      "Made OTA state transitions atomic with faster 64 KB SHA-256 hashing, Install Now recovery CTA, and auto-install on permission return",
+      "Bundled Watch App v0.6.1 (v7) with all v0.6.0 message-integrity, transport, voice, and smooth launch sync upgrades intact"
     ],
     "highlights": [
       {
-        "tag": "WATCH V0.6.0",
-        "title": "Smooth Launch & In-Place Sync",
-        "subtitle": "No more false empty-screen flashes or row-by-row jumping",
-        "details": "Quip on your watch now shows a calm syncing state on open, coalesces initial chat bursts into a single atomic render, and patches live updates in place."
+        "tag": "WATCH V0.6.1",
+        "title": "Rock-Solid Launch & Smooth Sync",
+        "subtitle": "Fixed launch crash with >5.5 KB of stack headroom",
+        "details": "Moved heavy view structures out of the watch thread stack so Quip launches cleanly every time—bringing smooth burst-coalesced sync and hardened message routing to your wrist."
       },
       {
-        "tag": "INTEGRITY",
-        "title": "Bulletproof Chat & AI Routing",
-        "subtitle": "Replies always go to the exact person you tapped",
-        "details": "Stable chat-ID bindings, request-generation AI reply matching, and correlated transaction IDs prevent wrong-chat opens, stale suggestions, and duplicate sends."
-      },
-      {
-        "tag": "RELIABILITY",
-        "title": "Hardened BLE, Voice & LVGL Engine",
-        "subtitle": "Non-dropping queues, clean voice cancellation, zero leaks",
-        "details": "Upgraded command queuing with automatic retries, finite voice capture timeouts, split-UTF-8 protection for Sinhala/emoji, and leak-free screen transitions."
+        "tag": "OTA UPDATER",
+        "title": "Instant SHA-256 Verify & Install",
+        "subtitle": "No more getting stuck after downloading an update",
+        "details": "Upgraded verification to atomic state updates with 64 KB buffered hashing, clear Install Now / Allow Permission prompts, and automatic installer launch when permission is granted."
       }
     ]
   },
